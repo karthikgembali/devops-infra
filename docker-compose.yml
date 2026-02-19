@@ -1,0 +1,15 @@
+version: "3.8"
+
+services:
+  backend:
+    image: karthikgembali/backend:1.0
+    ports:
+      - "2025:2025"
+    restart: always
+
+  frontend:
+    image: karthikgembali/frontend:1.0
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
